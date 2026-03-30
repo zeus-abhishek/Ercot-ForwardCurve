@@ -12,3 +12,5 @@ env/
 # Local env & cache
 .env
 .cache/
+.DS_Store
+**/.DS_Store
